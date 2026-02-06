@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-wood-deep overflow-hidden select-none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-wood {
+    @apply px-6 py-2 bg-wood hover:bg-wood-light text-white font-bold rounded shadow-tile transform active:scale-95 transition-all duration-150 border-2 border-wood-dark;
+  }
+
+  .board-container {
+    @apply bg-wood-dark p-4 rounded-lg shadow-2xl;
+    box-shadow: inset 5px 5px 15px rgba(0, 0, 0, 0.5), 5px 5px 15px rgba(0, 0, 0, 0.3);
+  }
+
+  .wood-panel {
+    @apply bg-wood rounded-lg shadow-tile p-4 border border-wood-light;
+    background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.05) 0px, rgba(255, 255, 255, 0.05) 2px, transparent 2px, transparent 4px);
+  }
+
+  .bg-wood-pattern {
+    @apply bg-wood-light;
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.2) 20px, transparent 21px),
+      radial-gradient(closest-corner at 20% 20%, rgba(255, 255, 255, 0.1) 10px, transparent 11px),
+      linear-gradient(to right, rgba(92, 64, 51, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(92, 64, 51, 0.1) 1px, transparent 1px);
+    background-size: 60px 60px, 40px 40px, 20px 20px, 20px 20px;
+  }
+}
